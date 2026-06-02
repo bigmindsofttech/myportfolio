@@ -1,0 +1,505 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Eric Lanjesi | Software Developer</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet">
+  <script defer src="vendor/js/all.min.js"></script>
+  <link rel="stylesheet" href="https://unpkg.com/aos@next/dist/aos.css"/>
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css"/>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- NAVBAR -->
+<nav class="navbar" id="navbar">
+  <div class="logo">Eric<span>.</span></div>
+
+  <ul class="nav-links" id="navLinks">
+    <li><a href="#home">Home</a></li>
+    <li><a href="#about">About</a></li>
+    <li><a href="#services">Services</a></li>
+    <li><a href="#projects">Projects</a></li>
+    <li><a href="#education">Education</a></li>
+    <li><a href="#blog">Blog</a></li>
+    <li><a href="#contact">Contact Us</a></li>
+  </ul>
+
+  <div class="nav-right">
+    <span class="theme-toggle" id="themeToggle" title="Toggle theme">
+      <i class="fa-solid fa-sun"  id="iconSun"></i>
+      <i class="fa-solid fa-moon" id="iconMoon"></i>
+    </span>
+    <button class="menu-toggle" id="menuToggle" aria-label="Open menu">
+      <i class="fa-solid fa-bars"  id="iconBars"></i>
+      <i class="fa-solid fa-xmark" id="iconX"></i>
+    </button>
+  </div>
+</nav>
+
+<!-- HERO -->
+<section class="hero" id="home">
+
+  <div class="hero-content" data-aos="fade-right">
+    <p class="intro">HELLO I'M</p>
+
+    <h1>Eric <span>Lanjesi</span></h1>
+
+    <h2>Software Developer &<br>Data Analytics Enthusiast</h2>
+
+    <p class="hero-description">
+      Computer Science student passionate about backend systems,
+      secure applications, web development, data analytics,
+      monitoring & evaluation, and database management.
+    </p>
+
+    <div class="hero-buttons">
+      <a href="#contact" class="btn primary-btn">Contact Me</a>
+      <a href="#projects" class="btn outline-btn">Portfolio</a>
+    </div>
+
+    <div class="hero-socials">
+      <a href="https://github.com/bigmindsofttech" target="_blank" class="soc-github" title="GitHub">
+        <i class="fa-brands fa-github"></i>
+      </a>
+      <a href="https://linkedin.com" target="_blank" class="soc-linkedin" title="LinkedIn">
+        <i class="fa-brands fa-linkedin-in"></i>
+      </a>
+      <a href="https://wa.me/265885566613" target="_blank" class="soc-whatsapp" title="WhatsApp">
+        <i class="fa-brands fa-whatsapp"></i>
+      </a>
+    </div>
+  </div>
+
+  <div class="hero-visual" data-aos="fade-left">
+    <div class="hero-photo-wrap">
+      <div class="photo-bg-circle"></div>
+      <img src="images/ChatGPT Image Jun 1, 2026, 04_12_39 PM.png" alt="Eric Lanjesi" class="hero-photo">
+    </div>
+    <div class="hero-badge">
+      <div class="badge-icon"><i class="fa-solid fa-laptop-code"></i></div>
+      <div>
+        <div class="badge-top">CS Student</div>
+        <div class="badge-sub">Univ. of Malawi</div>
+      </div>
+    </div>
+    <div class="hero-dots"></div>
+  </div>
+
+</section>
+
+<!-- ABOUT + SKILLS -->
+<section class="section" id="about">
+  <div class="about-split">
+
+    <div class="about-photo-col" data-aos="fade-right">
+      <div class="about-photo-wrap">
+        <div class="deco-circle dc-1"></div>
+        <div class="deco-circle dc-2"></div>
+        <img src="images/ChatGPT Image Jun 1, 2026, 04_12_39 PM.png" alt="Eric Lanjesi">
+      </div>
+    </div>
+
+    <div class="about-text-col" data-aos="fade-left">
+      <p class="section-sub">WHO I AM</p>
+      <h2 class="about-heading">About Me</h2>
+      <p class="about-bio">
+        Computer Science student at the University of Malawi, passionate about
+        building backend systems, secure applications, and data-driven solutions.
+        I combine software engineering with data analytics to deliver well-rounded
+        digital products.
+      </p>
+
+      <div class="skills-list">
+
+        <div class="skill-item">
+          <div class="skill-header"><span>Java</span><span>90%</span></div>
+          <div class="skill-track">
+            <div class="skill-fill sf-java" style="--w:90%"></div>
+          </div>
+        </div>
+
+        <div class="skill-item">
+          <div class="skill-header"><span>Spring Boot</span><span>85%</span></div>
+          <div class="skill-track">
+            <div class="skill-fill sf-spring" style="--w:85%"></div>
+          </div>
+        </div>
+
+        <div class="skill-item">
+          <div class="skill-header"><span>MySQL</span><span>80%</span></div>
+          <div class="skill-track">
+            <div class="skill-fill sf-mysql" style="--w:80%"></div>
+          </div>
+        </div>
+
+        <div class="skill-item">
+          <div class="skill-header"><span>Microsoft Excel</span><span>92%</span></div>
+          <div class="skill-track">
+            <div class="skill-fill sf-excel" style="--w:92%"></div>
+          </div>
+        </div>
+
+        <div class="skill-item">
+          <div class="skill-header"><span>Monitoring & Evaluation</span><span>75%</span></div>
+          <div class="skill-track">
+            <div class="skill-fill sf-me" style="--w:75%"></div>
+          </div>
+        </div>
+
+        <div class="skill-item">
+          <div class="skill-header"><span>R Programming</span><span>70%</span></div>
+          <div class="skill-track">
+            <div class="skill-fill sf-rlang" style="--w:70%"></div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+
+  </div>
+</section>
+
+<!-- SERVICES -->
+<section class="section gray-section" id="services">
+
+  <div class="section-title" data-aos="fade-up">
+    <h2>What I Do</h2>
+    <p>My Expertise</p>
+  </div>
+
+  <div class="services-grid">
+
+    <div class="service-card" data-aos="fade-up">
+      <div class="svc-icon"><i class="fa-solid fa-code"></i></div>
+      <h3>Software Development</h3>
+      <p>Building secure and scalable applications using Java, Spring Boot, MySQL, HTML, CSS and JavaScript.</p>
+    </div>
+
+    <div class="service-card featured" data-aos="fade-up" data-aos-delay="100">
+      <div class="svc-icon"><i class="fa-solid fa-globe"></i></div>
+      <h3>Website Development</h3>
+      <p>Designing and building responsive, modern websites with smooth animations and great user experience.</p>
+    </div>
+
+    <div class="service-card" data-aos="fade-up" data-aos-delay="200">
+      <div class="svc-icon"><i class="fa-solid fa-database"></i></div>
+      <h3>Database Systems</h3>
+      <p>Experienced in SQL, MySQL database design, normalization and backend architecture.</p>
+    </div>
+
+    <div class="service-card" data-aos="fade-up" data-aos-delay="300">
+      <div class="svc-icon"><i class="fa-solid fa-chart-line"></i></div>
+      <h3>Data Analytics</h3>
+      <p>Skilled in Microsoft Excel, Monitoring & Evaluation, statistical reporting and R Programming.</p>
+    </div>
+
+  </div>
+
+</section>
+
+<!-- PROJECTS -->
+<section class="section" id="projects">
+
+  <div class="section-title" data-aos="fade-up">
+    <h2>My Projects</h2>
+    <p>Recent Work</p>
+  </div>
+
+  <div class="swiper projectSwiper">
+    <div class="swiper-wrapper">
+
+      <div class="swiper-slide">
+        <div class="project-card project-card-link"
+          data-title="Portfolio Website"
+          data-image="images/WEBDESIGN.jpeg"
+          data-description="Responsive personal portfolio website with animations and modern UI."
+          data-tech="HTML, CSS, JavaScript, AOS, Swiper"
+          data-link="#contact">
+          <img src="images/WEBDESIGN.jpeg" alt="Portfolio">
+          <div class="project-overlay">
+            <span class="proj-tag">Web Design</span>
+            <h3>Portfolio Website</h3>
+            <p>Responsive portfolio with animations and modern UI.</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="swiper-slide">
+        <div class="project-card project-card-link"
+          data-title="Database System"
+          data-image="images/DATABASE.jpeg"
+          data-description="SQL backend system with proper normalization and authentication."
+          data-tech="MySQL, SQL, authentication, database design"
+          data-link="#contact">
+          <img src="images/DATABASE.jpeg" alt="Database">
+          <div class="project-overlay">
+            <span class="proj-tag">Database</span>
+            <h3>Database System</h3>
+            <p>SQL backend with normalization and authentication.</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="swiper-slide">
+        <div class="project-card project-card-link"
+          data-title="Food Ordering System"
+          data-image="images/SOFTWARE.jpeg"
+          data-description="Spring Boot + JWT + MySQL backend architecture for secure food ordering."
+          data-tech="Spring Boot, JWT, MySQL, REST API"
+          data-link="#contact">
+          <img src="images/SOFTWARE.jpeg" alt="Food App">
+          <div class="project-overlay">
+            <span class="proj-tag">Backend</span>
+            <h3>Food Ordering System</h3>
+            <p>Spring Boot + JWT + MySQL secure food ordering API.</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="swiper-slide">
+        <div class="project-card project-card-link"
+          data-title="Web Development Project"
+          data-image="images/UPDATESS.jpeg"
+          data-description="A fully responsive web application built with modern HTML, CSS and JavaScript featuring clean UI, smooth animations and great user experience across all devices."
+          data-tech="HTML, CSS, JavaScript, Responsive Design"
+          data-link="#contact">
+          <img src="images/UPDATESS.jpeg" alt="Web Development">
+          <div class="project-overlay">
+            <span class="proj-tag">Web Development</span>
+            <h3>Web Development Project</h3>
+            <p>Responsive web app with modern UI and smooth animations.</p>
+          </div>
+        </div>
+      </div>
+
+    </div>
+    <div class="swiper-pagination"></div>
+  </div>
+
+</section>
+
+<!-- PROJECT DETAIL MODAL -->
+<div class="project-modal" id="projectModal" hidden>
+  <div class="project-modal-content">
+    <button class="modal-close" id="modalClose" aria-label="Close">
+      <i class="fa-solid fa-xmark"></i>
+    </button>
+    <div class="modal-grid">
+      <div class="modal-image-wrapper">
+        <img src="" alt="Project" id="modalImage">
+      </div>
+      <div class="modal-info">
+        <span class="modal-tag">Project Details</span>
+        <h3 id="modalTitle"></h3>
+        <p id="modalDescription"></p>
+        <p class="modal-tech" id="modalTech"></p>
+        <div class="modal-actions">
+          <a href="#contact" class="btn primary-btn" id="modalLink">Contact Me</a>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- EDUCATION -->
+<section class="section gray-section" id="education">
+
+  <div class="section-title" data-aos="fade-up">
+    <h2>Education</h2>
+    <p>Academic Background</p>
+  </div>
+
+  <div class="edu-list">
+
+    <div class="edu-item" data-aos="fade-up">
+      <div class="edu-icon-wrap">
+        <i class="fa-solid fa-graduation-cap"></i>
+      </div>
+      <div class="edu-info">
+        <h3>Diploma in Computer Science</h3>
+        <h4>University of Malawi</h4>
+        <p>Currently pursuing a diploma in Computer Science at the University of Malawi under the Physics Department. Focused on programming, algorithms, data structures, and practical IT applications.</p>
+      </div>
+    </div>
+
+    <div class="edu-item" data-aos="fade-up" data-aos-delay="100">
+      <div class="edu-icon-wrap">
+        <i class="fa-solid fa-graduation-cap"></i>
+      </div>
+      <div class="edu-info">
+        <h3>Malawi School Certificate of Education.</h3>
+        <h4>Kabwabwa Secondary School</h4>
+        <p>Completed high school with strong performance in Mathematics, Physics, and related sciences, building a solid foundation for further academic studies.</p>
+      </div>
+    </div>
+
+    <div class="edu-item" data-aos="fade-up" data-aos-delay="200">
+      <div class="edu-icon-wrap">
+        <i class="fa-solid fa-graduation-cap"></i>
+      </div>
+      <div class="edu-info">
+        <h3>Data Analytics Certificate</h3>
+        <h4>University of Malawi</h4>
+        <p>Acquired skills in Microsoft Excel, Monitoring &amp; Evaluation, statistical analysis and R Programming for data-driven decision making.</p>
+      </div>
+    </div>
+
+  </div>
+
+</section>
+
+<!-- BLOG -->
+<section class="section" id="blog">
+
+  <div class="section-title" data-aos="fade-up">
+    <h2>Blog</h2>
+    <p>My Thoughts &amp; Insights</p>
+  </div>
+
+  <div class="swiper blogSwiper">
+    <div class="swiper-wrapper">
+
+      <div class="swiper-slide">
+        <div class="blog-card"
+          data-title="Challenges"
+          data-image="images/FRASTRATION.jpeg"
+          data-body="I have faced challenges in finding a team to work with, which has sometimes slowed my progress. But these obstacles have pushed me to become more self-reliant, resourceful, and adaptable. Learning to work independently while still seeking collaboration has made me a stronger, more resilient developer who can deliver results even under difficult circumstances.">
+          <div class="blog-card-img">
+            <img src="images/FRASTRATION.jpeg" alt="Challenges">
+          </div>
+          <div class="blog-card-body">
+            <h3>Challenges</h3>
+            <p>I have faced challenges in finding a team to work with, which has sometimes slowed my progress.</p>
+            <button class="btn outline-btn blog-read-btn">Read More</button>
+          </div>
+        </div>
+      </div>
+
+      <div class="swiper-slide">
+        <div class="blog-card"
+          data-title="Tech Tips or Lessons Learned"
+          data-image="images/planing use.jpeg"
+          data-body="Through my work in computer science and web development, I have learned the importance of clean code, proper documentation, version control, and continuous learning. Planning before coding, breaking problems into smaller parts, and testing often are habits that have significantly improved the quality and reliability of my projects.">
+          <div class="blog-card-img">
+            <img src="images/planing use.jpeg" alt="Tech Tips">
+          </div>
+          <div class="blog-card-body">
+            <h3>Tech Tips or Lessons Learned</h3>
+            <p>Through my work in computer science and web development, I have learned the importance of planning and clean code.</p>
+            <button class="btn outline-btn blog-read-btn">Read More</button>
+          </div>
+        </div>
+      </div>
+
+      <div class="swiper-slide">
+        <div class="blog-card"
+          data-title="Little Resources"
+          data-image="images/litle resources.jpeg"
+          data-body="Being able to work effectively with limited resources demonstrates adaptability, problem-solving, and creativity. In computer science and project development, it means finding efficient solutions, optimizing tools and code, and delivering quality results despite constraints, which is a valuable skill for any professional.">
+          <div class="blog-card-img">
+            <img src="images/litle resources.jpeg" alt="Little Resources">
+          </div>
+          <div class="blog-card-body">
+            <h3>Little Resources</h3>
+            <p>Being able to work effectively with limited resources demonstrates adaptability, problem-solving, and creativity.</p>
+            <button class="btn outline-btn blog-read-btn">Read More</button>
+          </div>
+        </div>
+      </div>
+
+    </div>
+    <div class="swiper-pagination"></div>
+  </div>
+
+</section>
+
+<!-- BLOG MODAL -->
+<div class="blog-modal" id="blogModal" hidden>
+  <div class="blog-modal-content">
+    <button class="modal-close" id="blogModalClose" aria-label="Close">
+      <i class="fa-solid fa-xmark"></i>
+    </button>
+    <div class="blog-modal-inner">
+      <div class="blog-modal-img-wrap">
+        <img src="" alt="" id="blogModalImage">
+      </div>
+      <div class="blog-modal-info">
+        <span class="modal-tag">Blog Post</span>
+        <h3 id="blogModalTitle"></h3>
+        <p id="blogModalBody"></p>
+      </div>
+    </div>
+    <button class="blog-modal-close-btn" id="blogModalCloseBtn">Close</button>
+  </div>
+</div>
+
+<!-- CONTACT -->
+<section class="section" id="contact">
+
+  <div class="section-title" data-aos="fade-up">
+    <h2>Contact Me</h2>
+    <p>Get In Touch</p>
+  </div>
+
+  <div class="contact-box" data-aos="fade-up" data-aos-delay="100">
+
+    <div class="contact-info">
+
+      <a href="mailto:lanjesseric60@gmail.com" class="contact-row">
+        <div class="contact-icon"><i class="fa-solid fa-envelope"></i></div>
+        <div class="contact-detail">
+          <span class="contact-label">Email</span>
+          <span class="contact-value">lanjesseric60@gmail.com</span>
+        </div>
+      </a>
+
+      <a href="tel:+265885566613" class="contact-row">
+        <div class="contact-icon"><i class="fa-solid fa-phone"></i></div>
+        <div class="contact-detail">
+          <span class="contact-label">Phone</span>
+          <span class="contact-value">+265 885 566 613</span>
+        </div>
+      </a>
+
+      <div class="contact-row">
+        <div class="contact-icon"><i class="fa-solid fa-location-dot"></i></div>
+        <div class="contact-detail">
+          <span class="contact-label">Location</span>
+          <span class="contact-value">Blantyre, Malawi</span>
+        </div>
+      </div>
+
+    </div>
+
+    <div class="contact-divider"></div>
+    <p class="contact-socials-label">Find me on</p>
+
+    <div class="contact-socials">
+      <a href="https://github.com/bigmindsofttech" target="_blank" class="github" title="GitHub">
+        <i class="fa-brands fa-github"></i>
+      </a>
+      <a href="https://linkedin.com" target="_blank" class="linkedin" title="LinkedIn">
+        <i class="fa-brands fa-linkedin"></i>
+      </a>
+      <a href="https://wa.me/265885566613" target="_blank" class="whatsapp" title="WhatsApp">
+        <i class="fa-brands fa-whatsapp"></i>
+      </a>
+    </div>
+
+  </div>
+
+</section>
+
+<footer>
+  <p>© 2026 Eric Lanjesi | All Rights Reserved</p>
+</footer>
+
+<script src="https://unpkg.com/aos@next/dist/aos.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
+<script src="script.js"></script>
+</body>
+</html>
